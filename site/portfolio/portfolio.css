@@ -81,18 +81,30 @@ body.pf-entered #pf-wall {
   position: absolute;
 }
 
-.pf-poster-tagline {
-  bottom: 14%;
+.pf-poster-lines {
   color: var(--pf-gold);
   font-family: "Open Sans", sans-serif;
-  font-size: calc(var(--pf-size) * 0.93);
-  font-style: italic;
   left: 8%;
-  letter-spacing: 2px;
+  line-height: 1.5;
   position: absolute;
   right: 8%;
   text-align: center;
+  top: 82%; /* just under the last name */
   z-index: 1;
+}
+
+.pf-poster-role {
+  color: #fff;
+  font-size: calc(var(--pf-size) * 1.07);
+  letter-spacing: 4px;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+}
+
+.pf-poster-tagline {
+  font-size: calc(var(--pf-size) * 0.93);
+  font-style: italic;
+  letter-spacing: 2px;
 }
 
 .pf-poster-tagline .pf-placeholder {

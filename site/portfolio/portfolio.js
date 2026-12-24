@@ -229,7 +229,9 @@
       img.alt = isPlaceholder(data.name) ? "" : "Portrait of " + data.name;
       img.style.objectPosition = data.headshotFocus || "";
     }
-    add(photo, "div", "pf-poster-tagline", data.tagline);
+    var lines = photo.appendChild(make("div", "pf-poster-lines"));
+    add(lines, "div", "pf-poster-role", data.role);
+    add(lines, "div", "pf-poster-tagline", data.tagline);
 
     var words = data.name.trim().split(/\s+/);
     var lastName = words.length > 1 ? words.pop() : "";
@@ -252,6 +254,48 @@
     });
   }
 
+  // The line above "Busk 'Til Dusk" on the poster behind the headshot. It read
+  // "Prologue #1"; the flyers for #2 and #3 are images in scene/tex.
+  var POSTER_HEADING = "TRACK #1";
+
+  // Both lines are one flat mesh, so drop the triangles of the upper line and
+  // put a drawn one in its place. Sizes are in the mesh's own units.
+  function retitlePoster(mesh) {
+    var position = mesh.geometry.attributes.position, index = mesh.geometry.index;
+    var kept = [];
+    for (var i = 0; i < index.count; i += 3) {
+      var corners = [index.getX(i), index.getX(i + 1), index.getX(i + 2)];
+      if (position.getY(corners[0]) < 10) kept.push.apply(kept, corners);
+    }
+
+    var canvas = document.createElement("canvas");
+    canvas.width = 1024;
+    canvas.height = 256;
+    var c = canvas.getContext("2d");
+    c.font = 'italic 300 144px "Open Sans", sans-serif';
+    c.fillStyle = c.strokeStyle = "#cec371";
+    c.lineWidth = 11; // the page only has the light weight, so thicken it
+    c.lineJoin = "round";
+    var gap = 38, letters = POSTER_HEADING.split("");
+    var widths = letters.map(function (l) { return c.measureText(l).width; });
+    var x = (1024 - widths.reduce(function (a, b) { return a + b; }) - gap * (letters.length - 1)) / 2;
+    letters.forEach(function (letter, i) {
+      c.fillText(letter, x, 180);
+      c.strokeText(letter, x, 180);
+      x += widths[i] + gap;
+    });
+
+    var texture = new THREE.Texture(canvas);
+    texture.needsUpdate = true;
+    var heading = new THREE.Mesh(
+      new THREE.PlaneBufferGeometry(256, 64),
+      new THREE.MeshBasicMaterial({ map: texture, transparent: true, side: THREE.DoubleSide })
+    );
+    heading.position.set(-4.6, 36.5, 0);
+    mesh.geometry.setIndex(new THREE.BufferAttribute(new Uint16Array(kept), 1));
+    mesh.parent.add(heading);
+  }
+
   function setUpWall() {
     var wall = document.getElementById("pf-wall");
     var enter = document.getElementById("pf-enter");
@@ -260,9 +304,14 @@
 
     // The poster is a window onto the 3D scene; its title is two objects in it.
     poster.addEventListener("load-complete", function () {
+      var title = null;
       poster.object3D.traverse(function (o) {
         if (/^Typography_(Genesis|Noir)/.test(o.name)) o.visible = false;
+        if (o.geometry && /^texttop/.test(o.parent.name)) title = o;
       });
+      if (!title) return;
+      var draw = function () { retitlePoster(title); };
+      document.fonts.load('italic 300 20px "Open Sans"').then(draw, draw);
     });
     matte.addEventListener("poster-mouse-over", function () { wall.classList.add("is-hovered"); });
     matte.addEventListener("poster-mouse-out", function () { wall.classList.remove("is-hovered"); });

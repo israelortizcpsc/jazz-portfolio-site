@@ -13,6 +13,7 @@
  */
 window.PORTFOLIO = {
   name: "Zion Ortiz",
+  role: "Jazz Musician", // start poster only, above the instruments; "" hides it
   tagline: "Bass, Saxophone, Piano",
 
   // The photo on the opening poster. Put a portrait-shaped image in the
