@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-92418405-2"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'UA-92418405-2');
+        </script>
+        <meta name="description" content="Genesis Noir: Busk 'Til Dusk">
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <meta property="og:image" content="/img/fb_share.jpg">
+        <meta property="og:image:height" content="1257">
+        <meta property="og:image:width" content="2400">
+        <meta property="og:description" content="Explore the stars and jazzy rhythms in this prologue for Genesis Noir">
+        <meta property="og:title" content="Genesis Noir: Busk 'Til Dusk">
+        <meta property="og:url" content="http://localhost:4173">
+        <meta name="twitter:card" content="summary">
+        <meta name="twitter:site" content="@GenesisNoirGame">
+        <meta name="twitter:title" content="Genesis Noir: Busk 'Til Dusk">
+        <meta name="twitter:description" content="Explore the stars and jazzy rhythms in this prologue for Genesis Noir">
+        <meta name="twitter:image" content="http://localhost:4173/img/fb_share.jpg">
+        <title>Genesis Noir: Busk 'Til Dusk</title>
+        <link rel="stylesheet" type="text/css" href="index.css">
+        <link href="http://localhost:4173/_ext/fonts.googleapis.com/css__q92a21a799a.css|Open+Sans:300,300i" rel="stylesheet">
+        <script src="index.min.js"></script>
+    </head>
+
+    <body>
+        <a-scene id="scene" 
+            antialias="true"
+            scene-init 
+            game-state-tick 
+            scene-ref-tick 
+            camera-mouse-pan 
+            camera-state>
+            
+            <a-entity id="raycaster" better-raycaster="objects: .clickable"></a-entity>
+
+            <a-entity id="poster" poster-scene></a-entity>
+            <a-entity id="matte" poster-matte></a-entity>
+
+            <a-entity id="cursor-plane" class="clickable" cursor-plane></a-entity>
+
+            <a-entity id="noman-busker" noman-busker></a-entity>
+            <a-entity id="coin-pile" coin-pile></a-entity>
+            <a-entity id="crowd" crowd-person-field></a-entity>
+            <a-entity id="starfield" starfield consume-click></a-entity>
+            <a-entity id="particles" particle-celebration></a-entity>
+            
+            <a-sky color="#15151b"></a-sky>
+            
+        </a-scene>
+
+        <div id="small-screen-fallback">
+            <img id="top-logo" src="img/top-logo.png"></img>
+            <img id="capture-gif"></img>
+            <div id="warning-copy">Check out this side-story on desktop!</div>
+            <div class="sm">(or make your browser window bigger)</div>
+        </div>
+
+        <div id="loader" class="visible display">
+            <div id="loader-sprite" class="f1"></div>
+            <div>Loading</div>
+        </div>
+
+        <div id="loader-overlay" class="visible display"></div>
+
+        <div id="side-menu">
+            <ul>
+                <a href="http://www.genesisnoirgame.com" title="Genesis Noir" target="_blank"><li>Learn More</li></a>
+                <a href="https://www.kickstarter.com/projects/1704150591/genesis-noir-a-cosmic-adventure" title="Kickstarter" target="_blank"><li>Kickstarter</li></a>
+            </ul>
+        </div>
+
+        <div id="audio-warning">Put on some headphones and turn your volume up.</div>
+
+        <div id="game-buttons">
+            <ul>
+                <li>
+                    <a class="game-button" href="#" id="button-clear" title="Clear">
+                        <img src="img/button_clear.png" alt="Icon of an x"/>
+                        <div>Clear</div>
+                    </a>
+                </li>
+
+                <li>
+                    <a class="game-button" href="#" id="button-share" title="Share">
+                        <img src="img/button_share.png" alt="Icon of an eyeball"/>
+                        <div>Share</div>
+                    </a>
+                </li>
+
+                <li>
+                    <a class="game-button" href="https://www.kickstarter.com/projects/1704150591/genesis-noir-a-cosmic-adventure" id="button-kickstarter" target="_blank" title="Visit the Kickstarter Page">
+                        <img src="img/button_ks.png" alt="Icon of a bowler hat"/>
+                        <div>Kickstart</div>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        
+        <div id="share-modal" class="modal-window">
+            <h1>Click to Copy this URL</h1>
+            <div class="clipboard-button" id="share-url-box" value="genesisnoirgame.com/teaser/50F4ke" data-clipboard-target="#share-url-box">genesisnoirgame.com/teaser/50F4ke</div>
+            <div class="small-copy">Delight your friends with your musical ways</div>
+             <button id="share-modal-close-button" class="modal-close-button" title="Close">
+                <img src="img/button_x.png" alt="Close icon">
+            </button>
+        </div>
+
+        <div id="no-constellation-modal" class="modal-window">
+            <h1>Try Making a Constellation First!</h1>
+             <button id="no-constellation-modal-close-button" class="modal-close-button" title="Close">
+                <img src="img/button_x.png" alt="Close icon">
+            </button>
+        </div>
+
+        <div id="confirm-modal" class="modal-window">
+            <h1>Are You Sure?</h1>
+            <button id="confirm-modal-button-yes" class="modal-confirm-button first-button" title="Yes"><p>Yes</p></button>
+            <button id="confirm-modal-button-no" class="modal-confirm-button" title="No"><p>No</p></button>
+            <button id="confirm-modal-close-button" class="modal-close-button" title="Close">
+                <img src="img/button_x.png" alt="Close icon">
+            </button>
+        </div>
+
+        <div id="load-error-modal" class="modal-window">
+            <h1>Oops!</h1>
+            <div class="medium-copy">There was a problem loading this constellation.</div>
+            <button id="load-error-modal-button-ok" class="modal-confirm-button" title="OK"><p>OK</p></button>
+            <button id="load-error-modal-close-button" class="modal-close-button" title="Close">
+                <img src="img/button_x.png" alt="Close icon">
+            </button>
+        </div>
+
+        <div id="modal-overlay"></div>
+
+    </body>
+
+</html>

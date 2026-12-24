@@ -1,0 +1,27 @@
+{
+  "source": "https://teaser.genesisnoirgame.com",
+  "baseUrl": "http://localhost:4173",
+  "builtAt": "2026-12-23T20:20:06.020Z",
+  "pages": [
+    "/"
+  ],
+  "fileCount": 240,
+  "copiedFromCdns": [],
+  "leftLive": [
+    "www.googletagmanager.com"
+  ],
+  "failures": [
+    {
+      "asset": "https://teaser.genesisnoirgame.com/sphere.js",
+      "error": "HTTP 404"
+    },
+    {
+      "asset": "https://teaser.genesisnoirgame.com/style/aframe.css",
+      "error": "HTTP 404"
+    },
+    {
+      "asset": "https://teaser.genesisnoirgame.com/aframe/src/style/aframe.css",
+      "error": "HTTP 404"
+    }
+  ]
+}

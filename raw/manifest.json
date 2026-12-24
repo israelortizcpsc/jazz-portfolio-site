@@ -1,0 +1,1056 @@
+{
+  "origin": "https://teaser.genesisnoirgame.com",
+  "pages": {
+    "/": {
+      "file": "page-42099b4af021e53fd8fd4e056c2568d7c2e3ffa8.html",
+      "url": "https://teaser.genesisnoirgame.com/"
+    }
+  },
+  "notFound": {
+    "file": "page-404.html",
+    "url": "https://teaser.genesisnoirgame.com/__site_export_missing_1798057201271"
+  },
+  "assets": {
+    "https://teaser.genesisnoirgame.com/index.css": {
+      "file": "asset-7a7569449383a0f51acf07c869372068de5700bc",
+      "contentType": "text/css"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/tempo.mid": {
+      "file": "asset-df8344be37f7d09749c24a77b4a4d534e7aeb693",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/img/button_clear.png": {
+      "file": "asset-b978312a2feca932127e03b6bf71b1e8ca0d31c6",
+      "contentType": "image/png"
+    },
+    "https://fonts.googleapis.com/css?family=Inknut+Antiqua:500|Open+Sans:300,300i": {
+      "file": "asset-18ed679f6ee755fc93a60b70b7236585f0452ced",
+      "contentType": "text/css; charset=utf-8"
+    },
+    "https://teaser.genesisnoirgame.com/img/button_ks.png": {
+      "file": "asset-c39dbf63b85f04d326e3056058d2d86912f4da67",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/img/button_x.png": {
+      "file": "asset-910b328a6616e1722450fbeb44d16e43f9f68585",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/img/button_share.png": {
+      "file": "asset-c6ab5cb4a26bb6842da86f5f145206fe120bc71f",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/img/top-logo.png": {
+      "file": "asset-bb2d703999d66e31edcbc359104b82077b932a7d",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/matte.glb": {
+      "file": "asset-51712cd0dc38dae6ee06f3f9862dede817a1fb63",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/img/loader.png": {
+      "file": "asset-b30f7b13081e21fed2de394de1a01ed58d7429d8",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/scene/scene.glb": {
+      "file": "asset-9330b32d9c707c88292798a36734dd9c2e61e3c0",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/constellation1.mp3": {
+      "file": "asset-c7c051086181fb8cccc91a5d664dc4eafb3e9b47",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/constellation3.mp3": {
+      "file": "asset-9350eedee5c20602000c5f1b08a7d9b9fdbf8ca7",
+      "contentType": "audio/mpeg"
+    },
+    "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4gaVI.woff2": {
+      "file": "asset-bfba295924f876cf1520c640485b80f5f99ded5a",
+      "contentType": "font/woff2"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/constellation4.mp3": {
+      "file": "asset-f9ace0cfd3cf7920e3ccf9150afcaaf744a53d8b",
+      "contentType": "audio/mpeg"
+    },
+    "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkWVAewA.woff2": {
+      "file": "asset-2099435a9612c483aeae3901179e9650ea311450",
+      "contentType": "font/woff2"
+    },
+    "https://teaser.genesisnoirgame.com/noman/noman.glb": {
+      "file": "asset-d5425549dce445845d300e8b7bb883d8ae7418c7",
+      "contentType": "application/octet-stream"
+    },
+    "https://fonts.gstatic.com/s/inknutantiqua/v16/Y4GRYax7VC4ot_qNB4nYpBdaKU33w4j-Zhs.woff2": {
+      "file": "asset-6032a8aa2bbac852da93c5e7ca9df4ebf369ca28",
+      "contentType": "font/woff2"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/constellation5.mp3": {
+      "file": "asset-47ff3fa0e511ba1113e78e07a59eb82726781264",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/constellation2.mp3": {
+      "file": "asset-514fd9164b8c3af0353f9ad4ba94e0dbff07b3f9",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/constellation8.mp3": {
+      "file": "asset-c3d19f53f4f5823ba71f984539b488edc42ed3fa",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/constellation10.mp3": {
+      "file": "asset-5b561ddf96193d1c1fe286870cd4e8c2b7dc19f2",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody1.mp3": {
+      "file": "asset-e329ec958a69e75ba7afe8313ae5091b0fc11129",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/constellation6.mp3": {
+      "file": "asset-af92faf52f1128f7c58df15a907135ba48135aca",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/constellation9.mp3": {
+      "file": "asset-eec87132fefdd53b46ccd40b33fc66f3c3fb76af",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody3.mp3": {
+      "file": "asset-e2eb322bfb26da92fd111820f53361c5b19fed21",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody6.mp3": {
+      "file": "asset-85f0b3b8be8b9959f113c1b1329a73ce9f7aeb64",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody7.mp3": {
+      "file": "asset-1a65174c042873a5e3a57c0e3f9bfa782a428d76",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody2.mp3": {
+      "file": "asset-d17adff630457a088f6c8539bbfab9112a7bf35c",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody4.mp3": {
+      "file": "asset-fdcb9aca20ae7363dfa0b47f4f3125fdb9d8019a",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/index.min.js": {
+      "file": "asset-8a9c22986685790d81d4a7065b5662103a8d94c9",
+      "contentType": "application/javascript"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody10.mp3": {
+      "file": "asset-d1ddd49cc0c040fc204fcb3ec9b5888c0aa47214",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody8.mp3": {
+      "file": "asset-dfb1ee0a020a45d9dc5160eabd4f7c5ef21c7161",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody5.mp3": {
+      "file": "asset-8aa959db8471506835f2d784f2cf9af5079d3d40",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/constellation7.mp3": {
+      "file": "asset-5ac47b61f0d70a282f54e2754231be77a900d00f",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody9.mp3": {
+      "file": "asset-b9b5fa9ec316f9f703e6cdfe52cf38b6360ceab3",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody15.mp3": {
+      "file": "asset-155423290be7c3c770c7f2f42d5efae21617aa9f",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody11.mp3": {
+      "file": "asset-8f5a4ff14c1627a0d8f90073bbbd4788fccdea85",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody17.mp3": {
+      "file": "asset-246815a59d10a730a9a8d694645f86d3a5263f52",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody14.mp3": {
+      "file": "asset-1c6688b5a00634b9a2105a92c3984c5e73b644fb",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody18.mp3": {
+      "file": "asset-ca02e08e0b63980c8331728df17f912620068ef5",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody16.mp3": {
+      "file": "asset-5cd76a3193f7e27bb00e726f62eaf6fc6f93e8e1",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody13.mp3": {
+      "file": "asset-565c2e60e3f9c278b4a19e391ad618e4d134fed2",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody19.mp3": {
+      "file": "asset-e75d23d7adf37f75d8e18124f3017962d4c79801",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody12.mp3": {
+      "file": "asset-113673cd203e4136aee05e161386993736e8897c",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody21.mp3": {
+      "file": "asset-023b6c7631efaa67de46d5747769b5e2c753cf71",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody22.mp3": {
+      "file": "asset-4e2128c5ed0b29b7b366db49836cf4e4b9e7d38e",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody25.mp3": {
+      "file": "asset-821d3603bec22c33656d43dc4a320d2faae513a3",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody26.mp3": {
+      "file": "asset-a0ea552cb15488c1d89b530ddece2808e5708a00",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody27.mp3": {
+      "file": "asset-eb7684873f4619a3e661dd61cbd99f15438e8ce6",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody20.mp3": {
+      "file": "asset-d404803adad3c734e42c09e258526f07a15ac4d5",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody24.mp3": {
+      "file": "asset-8428ba85427bcce4aedf10db2c1e7e0bca91fa85",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody23.mp3": {
+      "file": "asset-f38c927ac025737b49408f1e9c1aedce0ac6ee40",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody28.mp3": {
+      "file": "asset-5f41372b7f7e54eebaf4c7258423088ae95a14c3",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/stringstretch.mp3": {
+      "file": "asset-92f9370ecb8b7f0e842ec06248e876de8e72e8bb",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/success4.mp3": {
+      "file": "asset-88876c68fd177fd2254560538c021e32a8f03b97",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/success3.mp3": {
+      "file": "asset-7ffabb5a1eeeb3dec714e14da5370204f99c0928",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody29.mp3": {
+      "file": "asset-421324509b619b1204be58e964c5488e92d108bc",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/success2.mp3": {
+      "file": "asset-ad0538390ba87b3bf201b684e3d5f3150ae70ffe",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/BassMelody30.mp3": {
+      "file": "asset-f7220805c02fa90b972c05d2bea023afbde613d7",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/standup.mp3": {
+      "file": "asset-170bc5c8a9483aeb93b41f5144f3faf20d33ad1e",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/intro.mp3": {
+      "file": "asset-4e148455f490e60b90af7b2e4e693d78b579411d",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/success5.mp3": {
+      "file": "asset-17bbf156023df868b8b729f8c3ee27d8aed3a52e",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/applause.mp3": {
+      "file": "asset-b294386adf6eecc89c977f33d6e094a67a38d06b",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/ending.mp3": {
+      "file": "asset-ed13f2b1ae9f5d89f92508d0f8c04db0f0bb5ead",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/success1.mp3": {
+      "file": "asset-0831029fcfdc43da46132bd1b24d181978881704",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/loop-ambient.mp3": {
+      "file": "asset-e956901b6b332d86b3f1981945ef9e6707d1f62d",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/noman/tex/glow.jpg": {
+      "file": "asset-b21afa161b23f5d6f63407d1ef9d150be4a288e9",
+      "contentType": "image/jpeg"
+    },
+    "https://teaser.genesisnoirgame.com/noman/xref/hat.glb": {
+      "file": "asset-a2a84625d244b92be57b24025b022ca41b92fddf",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/loop-drums2.mp3": {
+      "file": "asset-6a9abb43a5591c58bc92855a044908abea0ba6b3",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/noman/tex/Body.png": {
+      "file": "asset-721f3ea67654a62d730c009e61290de3062e15a3",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/loop-shaker.mp3": {
+      "file": "asset-55bdfd5c796f1ba5cef4b47b2a34968d0120db86",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/loop-drums1.mp3": {
+      "file": "asset-c0228ee85153f9e3621a40858ca4fd468e17e540",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/loop-congas.mp3": {
+      "file": "asset-662e88a383affecf84354dba39113422b46e5f52",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/loop-woodblock.mp3": {
+      "file": "asset-09301a213992283c7bd821d55287edd7b3efc678",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/loop-horns.mp3": {
+      "file": "asset-1b01cc1f36ee9bcfdc1b9511dd01f4acebd540ca",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/noman/tex/Head.png": {
+      "file": "asset-39576b2d58cdda06d7840583db015cb98bfcb3ed",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/noman/tex/R_Coat.png": {
+      "file": "asset-e7d5d1719cb460d2adae270d3a0f67f9acf73d61",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/noman/tex/L_Coat.png": {
+      "file": "asset-8a568c36389af7a234a0ed0e4c6804071313e98f",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/noman/tex/L_Forearm.png": {
+      "file": "asset-0e643d676331023175471a0a8769a651c57721c9",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/noman/tex/R_Forearm.png": {
+      "file": "asset-125fc160e7692e94ac9d29afa1965ff9ef8fc43f",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/noman/tex/L_Bicep.png": {
+      "file": "asset-21333cefe9794d534fc4f96c9fff652c9df0bf5d",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/noman/tex/L_Leg.png": {
+      "file": "asset-21485448052120a9c620ac62b00d77e2f9196ad3",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/noman/tex/R_HandTop.png": {
+      "file": "asset-314ff36c943962185caada21a1e1219ac1747562",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/noman/tex/R_Bicep.png": {
+      "file": "asset-a3a64dea827b4c599a5f213df2b0d22f612edab6",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/third_party/draco/draco_decoder.wasm": {
+      "file": "asset-33b29a6d8cad5bc491f89b35da35613eb3c3a463",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/noman/tex/R_Leg.png": {
+      "file": "asset-09c24118a589182ed750f87ad165348d63ba356e",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/coin3.glb": {
+      "file": "asset-3b0ff6a080eb6417f6c705ca92cccd1470b01b46",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/coin1.glb": {
+      "file": "asset-c173ed129d3c7d9dfd61946465ff96446b0539fa",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/coin2.glb": {
+      "file": "asset-240931ad2e5a97b524c714a64145491abf83db84",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/noman/tex/Upright_Bass.png": {
+      "file": "asset-d15332046d7858afa1f706635acc723c0b62c005",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/third_party/draco/draco_wasm_wrapper.js": {
+      "file": "asset-e83babd079b0502e46a98284f1e5e9d4fdbc2f32",
+      "contentType": "application/javascript"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/continent2.glb": {
+      "file": "asset-425e830604ea92522300b6ee917ec371779213ca",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/continent4.glb": {
+      "file": "asset-000dd2ce3725fff5a71a276aab314da48e43e5d1",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/earthlight.glb": {
+      "file": "asset-dd72e50d458dc6455b6c3c21cdd0e820a465a385",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/continent3.glb": {
+      "file": "asset-fc0e89483a293e34a242ea613ef651df27ed571b",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/continent1.glb": {
+      "file": "asset-660d840999d5aa608d58c34c5ea583873c7c3825",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/earthblack.glb": {
+      "file": "asset-e9563353d866cfe049e2d06a5431f16e252d4bf3",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/handglass.glb": {
+      "file": "asset-254350dc21c39340181e8639564f89fc107ffb63",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/continent5.glb": {
+      "file": "asset-d81b214d8e4f6d20322e7b9a76e413578ccce122",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/continent6.glb": {
+      "file": "asset-9f41371e25823057f7f5c30e84ba970ef0aa7b00",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/beersmall.glb": {
+      "file": "asset-c5223f50d863ef30b5f47915b8ffffd5bfb7a0d1",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/beerbig.glb": {
+      "file": "asset-9bc5437b60daa02f7221f38bae865c001b936ad1",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/moon.glb": {
+      "file": "asset-9b1de5bfad1b186974f73993d0ef5426532ccd7d",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/satellite.glb": {
+      "file": "asset-5f3247244feeda634da81d6676052bcf7546e485",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/footertext.glb": {
+      "file": "asset-b5e203abbfb4d48f6e0804c594933bdff26152f4",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/streetlight.glb": {
+      "file": "asset-987b5ea4004d0c1f60f7da093cf9c42ef224bbd2",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/logogenesis.glb": {
+      "file": "asset-4b7e702774b82b68404a7c6763bed460a7036700",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/logonoir.glb": {
+      "file": "asset-9aeecc0b970ae0825682b8b49d9abd3996f509aa",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/noman.glb": {
+      "file": "asset-7943271b3e713023a8f3fda28e3232d827d7b06b",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/buildinglines.glb": {
+      "file": "asset-ccd2f9a418e65341868e51ae39c14aeb2afc5b9e",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/sun.glb": {
+      "file": "asset-6dfc7c7758ac585aca0f904d556b64cc2437b902",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/ceilingfan.glb": {
+      "file": "asset-1358311577ec2156ca1b0fbfb701c26814077259",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/table.glb": {
+      "file": "asset-e020c556ad7cd1024f04ac13e28447034952fb0f",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/citywindows.glb": {
+      "file": "asset-10d1bcca1ecc1abbdedbe74c10cf5cf23e1457d0",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/bar.glb": {
+      "file": "asset-d36e0c706530129bfc203bf7b77872713e3f2ac7",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/stars.glb": {
+      "file": "asset-547e980ed127d0a6b32147eba242a134f3fa4dee",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/barstool.glb": {
+      "file": "asset-b882766e6ad20676a1a5c878b1ed555ca943ddd5",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/doorman.glb": {
+      "file": "asset-9a989e5f969a0b3fad33b453c691c07713d6bc85",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/car.glb": {
+      "file": "asset-09da8cd22619cbe9449a0e90f1a7b99406287328",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/tex/CC3.jpg": {
+      "file": "asset-3b7121563866c9331dd1a2596d35cbf9201e8b3b",
+      "contentType": "image/jpeg"
+    },
+    "https://teaser.genesisnoirgame.com/scene/tex/CS1.jpg": {
+      "file": "asset-19ff0dcbf40ec257cba8f634b0ba8328817d41e8",
+      "contentType": "image/jpeg"
+    },
+    "https://teaser.genesisnoirgame.com/scene/tex/noise.png": {
+      "file": "asset-68340254c53fa9980491a090d1e93253ff59347c",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/doorframe.glb": {
+      "file": "asset-02947a27f998da1ba2cdbe42db693bac8ce87d16",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/tex/CL1.jpg": {
+      "file": "asset-d66db1c95e44839d589c8222149d553c1de43356",
+      "contentType": "image/jpeg"
+    },
+    "https://teaser.genesisnoirgame.com/scene/tex/crowd_group3.png": {
+      "file": "asset-37dded4d09c3cb4885df9ecc305f7a0eb3c25272",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/scene/tex/smallbeer.png": {
+      "file": "asset-bab1bc03137a5a2411ede78887c639e9e87c4e48",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/scene/tex/CC2.jpg": {
+      "file": "asset-60fa71a2c6dc9346418d7c1c6668a41bf3343b1c",
+      "contentType": "image/jpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody17.mid": {
+      "file": "asset-7d7d2071936f818176f98747a7c8caf3580ce62a",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody4.mid": {
+      "file": "asset-6debf42e54ccdac34736af48a00cef9fe7e6ec79",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/scene/tex/crowd_group2.png": {
+      "file": "asset-b8e16ee044f6a8021d9d3482e33e227c101502a2",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/scene/tex/CS2.jpg": {
+      "file": "asset-e0c1f4419a7fd8a175d1c3fa624e92dd8d80302a",
+      "contentType": "image/jpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody6.mid": {
+      "file": "asset-ed1c3cc2e9bd81f9c8cc23be86c775b5ff109085",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody5.mid": {
+      "file": "asset-8132b247b61346e2f8c55186623cca78228e3b35",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody28.mid": {
+      "file": "asset-a40959ec05c2f24486f2a1575c0f498d5ac3c9bb",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/scene/tex/crowd_group1.png": {
+      "file": "asset-bc1ae466574f9ff7fc3e6759738ad966fa36f3f7",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody7.mid": {
+      "file": "asset-e72329bd2c7ed63ad99eba7951a1a7f4909e3aff",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody9.mid": {
+      "file": "asset-b9fb9747ba4e4976a838b7094c8e4d5943871c5c",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody14.mid": {
+      "file": "asset-5c7681349a87f39bb1f273d54f95d79871d84277",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody2.mid": {
+      "file": "asset-bb38f9fc724bcf9c44d40c0a06416646b2ac6e04",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody26.mid": {
+      "file": "asset-3886a0362e9919c584b031201f96e4eecf775fb7",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody16.mid": {
+      "file": "asset-a29b408ecba15b02c4e647294314fd25d8418645",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody29.mid": {
+      "file": "asset-47c79bb3301c822ce49fc88d0364d520ef431215",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody25.mid": {
+      "file": "asset-966bfb73476aead5542d015a1a5c2c9d08241ed1",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody13.mid": {
+      "file": "asset-06c226cac253944f8da4c57703ee962d720503c8",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody22.mid": {
+      "file": "asset-53083731f0e20a142d525f2db9a308e27296ad4b",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody10.mid": {
+      "file": "asset-ccce3a4be7c8b65698c1b421ecce5c041ad910d8",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody15.mid": {
+      "file": "asset-97669c36020f5c396ab6564ae9882a12ca2698c7",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody23.mid": {
+      "file": "asset-be877e3ce8d1f02c22c799d21793a41f606f4b2e",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody11.mid": {
+      "file": "asset-20f47b975ef2cda641f5e8bd12e78f92afb729fa",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody18.mid": {
+      "file": "asset-d8817c4be431715d4289396d9f92af1f318eb4b9",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody1.mid": {
+      "file": "asset-bcf259a5c51231300e2dff5c19c6ba2ee4247bb0",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody21.mid": {
+      "file": "asset-b8f53d62fced9776035d36f15c86ce4197db33ab",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody30.mid": {
+      "file": "asset-60baa0079d0d0745c8d53c39df34646bc07d7e8c",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody20.mid": {
+      "file": "asset-40814d168976ee137997473704f2a801444ebf45",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/ending.mid": {
+      "file": "asset-4577b306b1ddff0b015f37b87816a68754f658c5",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody8.mid": {
+      "file": "asset-16de4e535d7e0ddac56e106fe9da7a1b3ea48c65",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody19.mid": {
+      "file": "asset-da45a251b5a0273e6d563044e126cfcc57bd8c89",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody3.mid": {
+      "file": "asset-478fab9f391f392c6574a34095def789b848f441",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/loop-woodblock.mid": {
+      "file": "asset-d13a1be0f0a2470487b8bbbccf210a7bafddb3ff",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody24.mid": {
+      "file": "asset-ca71d08bc4ffb593735c2f5f8b17a009cb8fc1ab",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/cornerbend.glb": {
+      "file": "asset-9f18c392da4dc004d7ebe08fed031078f27f6776",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody12.mid": {
+      "file": "asset-78aafc62bbf3fc2dba9b87ad1210a940bbaba225",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/scene/tex/missmass.png": {
+      "file": "asset-ed89c7c44e591406f4f24796c49dac8e2ecda08b",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/BassMelody27.mid": {
+      "file": "asset-e259eb909fb1a6fb5a4170ee355fc6b5ed3765b6",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/scene/xref/trashcan.glb": {
+      "file": "asset-c24555664b53b2d48d87859500b49af519e43ef8",
+      "contentType": "application/octet-stream"
+    },
+    "https://teaser.genesisnoirgame.com/scene/tex/bricks.png": {
+      "file": "asset-0a095690879c889476d793b08909aa7d9712bec7",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/scene/tex/adgun.png": {
+      "file": "asset-7642b40ada47ec8493ceea68a1b1c386ba499846",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/scene/tex/wanted.png": {
+      "file": "asset-390c136e8fcc9824d26b48c879bce48640c4796a",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/loop-drums1.mid": {
+      "file": "asset-ae363eb643d1e7a468d5f9927e9075d0d1e1b663",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/img/noman-finale.png": {
+      "file": "asset-ad73ef93cf745f176099ad222bc9e9324f30f3db",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/img/noman-intro.png": {
+      "file": "asset-f3b0a3dc5f2551c4b0e58b50ab4175ec813251e8",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/img/noman-bow-alpha.png": {
+      "file": "asset-287fbeb67ab203af624a77d07d6692d2145c3a24",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/scene/tex/postercorner.png": {
+      "file": "asset-a1a3056b2a87e0ca543e153538e0ef65b8975c17",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/scene/tex/trashcan.png": {
+      "file": "asset-01b046779a2396f63ad01711511b05c35fd9c687",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/scene/tex/adprologue2.png": {
+      "file": "asset-277423d1f1b21f92e69afbf737a9870cf07dc571",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/img/noman-intro-alpha.png": {
+      "file": "asset-be7b36a5b2dc1f486248977787c5ec18c75193c4",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/loop-ambient.mid": {
+      "file": "asset-269e631294e0e2f3a2f09c93d557b1a9bc9c56d4",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/scene/tex/streetlight_pole.png": {
+      "file": "asset-6cdb321463100815541aa78829e5bc14102b3382",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/img/noman-bow.png": {
+      "file": "asset-e5c984c1834043d72794a953837c4e8e7687dc21",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/loop-drums2.mid": {
+      "file": "asset-bb566aad4688c95765d32bd0c24bf2953702ce1c",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/img/star.png": {
+      "file": "asset-176ae80cc6bd93e6c0b5479b268d0cea2dc33081",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/cointosshat2.mp3": {
+      "file": "asset-f90baa82e3bf8b892486dccfa2244016328aeb55",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/cointoss1.mp3": {
+      "file": "asset-99c567d386c8598a11a230318a795ccab4c859f1",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/img/crowd_single1.png": {
+      "file": "asset-33f1f4d461e30ce2399a3204338d1cc2c353c492",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/img/crowd_single6.png": {
+      "file": "asset-95bc08ad5a1adbc7899ab78711df5ac7ff4cd992",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/fx/fx.json": {
+      "file": "asset-051e6f86a9b08c9c0d01691bc240c43375469af5",
+      "contentType": "application/json"
+    },
+    "https://teaser.genesisnoirgame.com/img/crowd_single7.png": {
+      "file": "asset-180193f7cfbc3f50011d3ff444a4568e145fe18c",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/img/crowd_single2.png": {
+      "file": "asset-c929a2c3eb6e2f7e29dce5a9368536d605e648a7",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/img/crowd_single9.png": {
+      "file": "asset-732ad0275c7b20c72bc6afa83d7bdcf4ee59bf77",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/img/crowd_single4.png": {
+      "file": "asset-532a1aa0de7d6c256364e6cd4d6f5f75c14c4347",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/img/crowd_single8.png": {
+      "file": "asset-bf3fb2ed21a29e85ccdb25a4abc4352b5807a9b6",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/img/crowd_single5.png": {
+      "file": "asset-10cc0f2dc0be192c69f6ef1a1b24220d4dc38aaa",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/img/crowd_single10.png": {
+      "file": "asset-5f07fe3e2b44a659e01348d1bbbd5ce8984ce010",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/cointosshat1.mp3": {
+      "file": "asset-0d74ab473b20733fd7dc1a68bcee3ac1e4ff2444",
+      "contentType": "audio/mpeg"
+    },
+    "https://teaser.genesisnoirgame.com/img/crowd_single3.png": {
+      "file": "asset-1322368209d919dc8bfc847fa4fcf69a2b4e12fa",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/loop-congas.mid": {
+      "file": "asset-a2b0791a9f1a60b9b670ea5fc243dab5827fe263",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/loop-shaker.mid": {
+      "file": "asset-84003c15b3ae036eaf607e54d38d41c5f2173c24",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/img/noman-finale.json": {
+      "file": "asset-b490b4864dde249e6b849aecf798c84b17302bbe",
+      "contentType": "application/json"
+    },
+    "https://teaser.genesisnoirgame.com/img/noman-bow.json": {
+      "file": "asset-a5dc0ca120550cbe8b1bd138953bafec64bda9d6",
+      "contentType": "application/json"
+    },
+    "https://teaser.genesisnoirgame.com/scene/tex/postercorner_alpha.jpg": {
+      "file": "asset-f055dc5b305403a83bd3d40d54cf538e80218e8c",
+      "contentType": "image/jpeg"
+    },
+    "https://teaser.genesisnoirgame.com/sfx/midi/loop-horns.mid": {
+      "file": "asset-4d675e6d26a870b8433d2b11574e5b9c23d076d6",
+      "contentType": "audio/midi"
+    },
+    "https://teaser.genesisnoirgame.com/fx/fx-01.png": {
+      "file": "asset-21ef19f7889eb7d95c0563730b7b93d07da486a4",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/fx/fx-04.png": {
+      "file": "asset-dfc88e344e944d243f2488530eebb4eea130dcc2",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/img/noman-finale-alpha.png": {
+      "file": "asset-2e77b83cca85ed38a3e1f2b1c5498a5848e41a5b",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/img/noman-intro.json": {
+      "file": "asset-5fe0dad754435b2c7bc41fb0804d533dae91adb0",
+      "contentType": "application/json"
+    },
+    "https://teaser.genesisnoirgame.com/fx/fx-02.png": {
+      "file": "asset-95a3b4d5aec549f4f1033cd3364ed934f1134bbd",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/fx/fx-06.png": {
+      "file": "asset-8cb867ade0c78f40dee118236509a2266ddfabf5",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/fx/fx-07.png": {
+      "file": "asset-1794c701a0e2a0aabece1028d8399fd7d12680a1",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/fx/fx-09.png": {
+      "file": "asset-6ab34a25b206d7a73f0b674c627f11468c199ff2",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/fx/fx-10.png": {
+      "file": "asset-46e2a1db6e72f3d5801ff63611d74b2107723d2c",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/fx/fx-05.png": {
+      "file": "asset-70ac6ec8f444feb4d431c3625c6bd3d70c87679d",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/fx/fx-03.png": {
+      "file": "asset-7ed9bd595056b5a793bbe343ff5f026d13d52c62",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/fx/fx-11.png": {
+      "file": "asset-fa74091dbdfb2a348afc6426eca3f219403e134a",
+      "contentType": "image/png"
+    },
+    "https://fonts.googleapis.com/css?family=Inknut+Antiqua:500": {
+      "file": "asset-87c4cd2d1c842e22eea73bc0f90238894382d6d5",
+      "contentType": "text/css; charset=utf-8"
+    },
+    "https://teaser.genesisnoirgame.com/fx/fx-12.png": {
+      "file": "asset-64d1f1e959819fee99def8ef1e829d7fb38d346b",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/fx/fx-08.png": {
+      "file": "asset-8354e1f03544bb8ae140e62798f0a4b89958bb0d",
+      "contentType": "image/png"
+    },
+    "https://teaser.genesisnoirgame.com/img/fb_share.jpg": {
+      "file": "asset-a131eb329c805499d50319be5192a7bce1e78434",
+      "contentType": "image/jpeg"
+    },
+    "http://teaser.genesisnoirgame.com/img/fb_share.jpg": {
+      "file": "asset-a75dee1a56f09ab43b6edabe47eb7fc9d8e7b041",
+      "contentType": "image/jpeg"
+    },
+    "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkWV0ewJER.woff2": {
+      "file": "asset-badd4fd9fa569a8ea194382f4c6d947fa9decc57",
+      "contentType": "font/woff2"
+    },
+    "https://fonts.gstatic.com/s/inknutantiqua/v16/Y4GRYax7VC4ot_qNB4nYpBdaKU33w4jwZhs4YA.woff2": {
+      "file": "asset-d1c727e6fa3d772279378686c767cd6a64bd72b3",
+      "contentType": "font/woff2"
+    },
+    "https://fonts.gstatic.com/s/inknutantiqua/v16/Y4GRYax7VC4ot_qNB4nYpBdaKU33w4j_Zhs4YA.woff2": {
+      "file": "asset-fc1e20c947d155b25e7b528b6c5873a0c72e51ca",
+      "contentType": "font/woff2"
+    },
+    "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkWT4ewJER.woff2": {
+      "file": "asset-accd80ae69276154b8236cb46e7fec0078ee9a8b",
+      "contentType": "font/woff2"
+    },
+    "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkWSwewJER.woff2": {
+      "file": "asset-bd3e44c15e11ee1115a6d012230c3487b873696b",
+      "contentType": "font/woff2"
+    },
+    "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkWVwewJER.woff2": {
+      "file": "asset-65d50e79497435cff9fbd03fa7ef5897a7ab6248",
+      "contentType": "font/woff2"
+    },
+    "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkWV8ewJER.woff2": {
+      "file": "asset-1fcc6f007369b372e77fba7f97795eaa42dbde44",
+      "contentType": "font/woff2"
+    },
+    "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkWVIewJER.woff2": {
+      "file": "asset-824a0b94ca9265b02fb840e903b9ce01018b47ab",
+      "contentType": "font/woff2"
+    },
+    "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkWVMewJER.woff2": {
+      "file": "asset-a2846b7cd87522971d0625908a69feb50d8fb3d8",
+      "contentType": "font/woff2"
+    },
+    "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkWV4ewJER.woff2": {
+      "file": "asset-354ecb4f6647cfdc0b9e1ed68450497a69ba9b0b",
+      "contentType": "font/woff2"
+    },
+    "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4taVIGxA.woff2": {
+      "file": "asset-526821ec597be1c7ccd0a902901106ff43df8d26",
+      "contentType": "font/woff2"
+    },
+    "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkWVQewJER.woff2": {
+      "file": "asset-06f9b13aa6bc6f5a3b5ab6a6521a75db526bed1d",
+      "contentType": "font/woff2"
+    },
+    "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4kaVIGxA.woff2": {
+      "file": "asset-41bc7f1bb0d705d3f1edfb8c73bf904746ff5328",
+      "contentType": "font/woff2"
+    },
+    "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4saVIGxA.woff2": {
+      "file": "asset-d9f17e6c629b0c09bbb733476ee645c595c5e09d",
+      "contentType": "font/woff2"
+    },
+    "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4jaVIGxA.woff2": {
+      "file": "asset-58882f225bd6ffa59daf299b9d90a65eecfd413e",
+      "contentType": "font/woff2"
+    },
+    "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B5caVIGxA.woff2": {
+      "file": "asset-abb93fd5f60544bbc2045f4ae7b7fc654926f25c",
+      "contentType": "font/woff2"
+    },
+    "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4iaVIGxA.woff2": {
+      "file": "asset-0b3235ce81c796e63da136712b6a2e7ea76e515a",
+      "contentType": "font/woff2"
+    },
+    "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4vaVIGxA.woff2": {
+      "file": "asset-91cfaf5c5663f8bb866cbc7ca1b4d0ec9b079317",
+      "contentType": "font/woff2"
+    },
+    "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B5OaVIGxA.woff2": {
+      "file": "asset-b1a87311f265b12261d47a833a64be23f1cb0a2f",
+      "contentType": "font/woff2"
+    },
+    "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4uaVIGxA.woff2": {
+      "file": "asset-713b0dccb4a0ba37482580d05c23270d32d675be",
+      "contentType": "font/woff2"
+    },
+    "https://teaser.genesisnoirgame.com/img/capture.gif": {
+      "file": "asset-c0e7ccdfcb0bf3c49d8a428c50c024d43177c631",
+      "contentType": "image/gif"
+    }
+  },
+  "failures": [
+    {
+      "asset": "https://teaser.genesisnoirgame.com/sphere.js",
+      "error": "HTTP 404"
+    },
+    {
+      "asset": "https://teaser.genesisnoirgame.com/style/aframe.css",
+      "error": "HTTP 404"
+    },
+    {
+      "asset": "https://teaser.genesisnoirgame.com/aframe/src/style/aframe.css",
+      "error": "HTTP 404"
+    }
+  ],
+  "crawledAt": "2026-12-23T20:20:05.367Z",
+  "trailingPages": [],
+  "cfg": {
+    "fullHosts": [
+      "framerusercontent.com",
+      "framerstatic.com",
+      "fonts.gstatic.com",
+      "fonts.googleapis.com"
+    ],
+    "skipHosts": [
+      "google-analytics.com",
+      "googletagmanager.com",
+      "doubleclick.net",
+      "googlesyndication.com",
+      "googleadservices.com",
+      "facebook.net",
+      "facebook.com",
+      "hotjar.com",
+      "clarity.ms",
+      "segment.com",
+      "segment.io",
+      "mixpanel.com",
+      "cloudflareinsights.com",
+      "sentry-cdn.com",
+      "sentry.io",
+      "intercom.io",
+      "intercomcdn.com",
+      "crisp.chat",
+      "hubspot.com",
+      "hs-scripts.com",
+      "hs-analytics.net",
+      "hsforms.net",
+      "hsforms.com",
+      "events.framer.com",
+      "stripe.com",
+      "stripe.network",
+      "paypal.com",
+      "paypalobjects.com",
+      "challenges.cloudflare.com",
+      "hcaptcha.com",
+      "recaptcha.net",
+      "www.google.com",
+      "www.gstatic.com",
+      "maps.googleapis.com",
+      "maps.gstatic.com",
+      "youtube.com",
+      "ytimg.com",
+      "youtube-nocookie.com",
+      "vimeo.com",
+      "vimeocdn.com",
+      "typekit.net",
+      "fontawesome.com",
+      "calendly.com",
+      "typeform.com"
+    ],
+    "autoHosts": [],
+    "siteOrigins": [
+      "https://teaser.genesisnoirgame.com",
+      "https://www.teaser.genesisnoirgame.com",
+      "http://teaser.genesisnoirgame.com",
+      "http://www.teaser.genesisnoirgame.com"
+    ],
+    "keepQuery": false
+  },
+  "liveHosts": [
+    "www.googletagmanager.com"
+  ]
+}

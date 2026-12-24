@@ -1,0 +1,646 @@
+/* Portfolio layer. Colours, type and motion are taken from index.css so it
+   reads as part of the scene. Loaded after index.css. */
+
+:root {
+  --pf-gold: #e0cf6c;
+  --pf-text: #c4c1b3;
+  --pf-minor: #97948a;
+  --pf-line: #494948;
+  --pf-ink: rgba(17, 17, 23, 0.94);
+  --pf-ease: cubic-bezier(0.3, 0, 0.6, 1);
+  --pf-size: 14px;
+  --pf-footer: 100px;
+}
+
+/* index.css enlarges everything on high-density screens at this breakpoint */
+@media only screen and (min-resolution: 120dpi) {
+  :root {
+    --pf-size: 16px;
+    --pf-footer: 125px;
+  }
+}
+
+.pf-visually-hidden {
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+/* ---------- the poster: headshot and name ---------- */
+
+.pf-poster {
+  aspect-ratio: 404 / 614;
+  overflow: hidden;
+  position: relative;
+}
+
+/* The camera's view scales with window height only, so vh keeps this exactly
+   over the poster in the scene at any window shape. */
+#pf-wall {
+  height: 76.05vh;
+  left: calc(50vw - 25.15vh);
+  pointer-events: none;
+  position: absolute;
+  top: 12.15vh;
+  transition: opacity 0.35s;
+  width: 50.6vh;
+  z-index: 700;
+}
+
+body.pf-entered #pf-wall {
+  opacity: 0;
+}
+
+.pf-poster-photo {
+  background: #15161e;
+  inset: 0;
+  position: absolute;
+  transition: opacity 0.6s var(--pf-ease);
+}
+
+.pf-poster.is-hovered .pf-poster-photo {
+  opacity: 0;
+}
+
+.pf-poster-photo img {
+  display: block;
+  filter: grayscale(1) contrast(1.05);
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* darkens the photo behind the lettering, whatever photo is used */
+.pf-poster-photo::after {
+  background: linear-gradient(rgba(11, 10, 16, 0.8), rgba(11, 10, 16, 0) 30%, rgba(11, 10, 16, 0) 52%, rgba(11, 10, 16, 0.92) 74%);
+  content: "";
+  inset: 0;
+  position: absolute;
+}
+
+.pf-poster-tagline {
+  bottom: 14%;
+  color: var(--pf-gold);
+  font-family: "Open Sans", sans-serif;
+  font-size: calc(var(--pf-size) * 0.93);
+  font-style: italic;
+  left: 8%;
+  letter-spacing: 2px;
+  position: absolute;
+  right: 8%;
+  text-align: center;
+  z-index: 1;
+}
+
+.pf-poster-tagline .pf-placeholder {
+  color: inherit;
+}
+
+.pf-poster-name {
+  height: 100%;
+  inset: 0;
+  position: absolute;
+  width: 100%;
+}
+
+.pf-poster-name path {
+  fill: none;
+  stroke: var(--pf-gold);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+
+.pf-poster-name text {
+  fill: var(--pf-gold);
+  font: 40px "Inknut Antiqua", serif;
+}
+
+/* for keyboards: the scene itself only listens to the mouse */
+#pf-enter {
+  -webkit-appearance: none;
+  background: var(--pf-ink);
+  border: 1px solid var(--pf-gold);
+  color: var(--pf-gold);
+  font: italic 14px "Open Sans", sans-serif;
+  left: 50%;
+  opacity: 0;
+  padding: 12px 20px;
+  pointer-events: none;
+  position: absolute;
+  top: 3vh;
+  transform: translateX(-50%);
+  z-index: 800;
+}
+
+#pf-enter:focus-visible {
+  opacity: 1;
+  outline: none;
+}
+
+#pf-enter:disabled {
+  display: none;
+}
+
+/* ---------- name in the corner of the sky, once inside ---------- */
+
+#pf-masthead {
+  color: var(--pf-gold);
+  left: 40px;
+  max-width: 260px;
+  opacity: 0;
+  pointer-events: none;
+  position: absolute;
+  top: 32px;
+  transition: opacity 1.5s;
+  visibility: hidden;
+  z-index: 800;
+}
+
+body.pf-in-scene #pf-masthead {
+  opacity: 1;
+  visibility: visible;
+}
+
+.pf-name {
+  font-family: "Inknut Antiqua", serif;
+  font-size: calc(var(--pf-size) * 1.6);
+  line-height: 1.35;
+}
+
+.pf-tagline {
+  color: var(--pf-text);
+  font-family: "Open Sans", sans-serif;
+  font-size: calc(var(--pf-size) * 0.93);
+  font-style: italic;
+  letter-spacing: 1px;
+  line-height: 1.6;
+  margin-top: 4px;
+}
+
+.pf-credit {
+  color: var(--pf-minor);
+  font-family: "Open Sans", sans-serif;
+  font-size: calc(var(--pf-size) * 0.8);
+  letter-spacing: 0.5px;
+  line-height: 1.6;
+}
+
+#pf-credit-desktop {
+  bottom: 24px;
+  left: 40px;
+  max-width: 170px;
+  position: absolute;
+  z-index: 800;
+}
+
+#pf-masthead,
+#pf-credit-desktop {
+  user-select: none; /* drags that start on a star pass over these */
+}
+
+.pf-credit a {
+  color: inherit;
+  transition: color 0.3s;
+}
+
+.pf-credit a:hover {
+  color: var(--pf-gold);
+}
+
+/* ---------- existing controls ---------- */
+
+/* it was invisible but still clickable before the intro finished */
+#game-buttons:not(.visible) {
+  visibility: hidden;
+}
+
+/* the scene script needs these to exist; saving needs a server we don't have */
+#game-buttons .pf-unused {
+  display: none;
+}
+
+/* ---------- section names among the stars ---------- */
+
+#pf-sky {
+  opacity: 0;
+  transition: opacity 1.5s;
+  visibility: hidden;
+}
+
+body.pf-in-scene #pf-sky {
+  opacity: 1;
+  visibility: visible;
+}
+
+body.pf-finale #pf-sky {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.pf-label {
+  -webkit-appearance: none;
+  background: transparent;
+  border: 0;
+  color: #fff;
+  cursor: pointer;
+  font-family: "Inknut Antiqua", serif;
+  font-size: calc(var(--pf-size) * 0.93);
+  left: 0;
+  letter-spacing: 2px;
+  line-height: 1.4;
+  padding: 10px 14px;
+  position: absolute;
+  text-shadow: 0 0 8px #15161e, 0 0 3px #15161e;
+  text-transform: uppercase;
+  top: 0;
+  transition: color 0.3s, opacity 0.4s;
+  user-select: none;
+  z-index: 840;
+}
+
+.pf-label:hover,
+.pf-label[aria-expanded="true"] {
+  color: var(--pf-gold);
+}
+
+body.pf-reading .pf-label[aria-expanded="false"]:not(:hover) {
+  opacity: 0.35;
+}
+
+body.pf-pointing,
+body.pf-pointing canvas {
+  cursor: pointer;
+}
+
+/* ---------- the info, strung together like a constellation ---------- */
+
+#pf-info {
+  box-sizing: border-box;
+  color: var(--pf-text);
+  cursor: default;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  width: min(376px, 44vw);
+  z-index: 850;
+}
+
+#pf-info[hidden] {
+  display: none;
+}
+
+/* no box: the sky just gets darker behind the words */
+#pf-info::before {
+  animation: pf-fade 0.35s both;
+  background: var(--pf-ink);
+  border-radius: 24px;
+  box-shadow: 0 0 34px 22px var(--pf-ink);
+  content: "";
+  inset: 4px;
+  position: absolute;
+  z-index: -1;
+}
+
+/* the gold label in the sky is the visible heading */
+#pf-info h2 {
+  clip-path: inset(50%);
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  position: absolute;
+  width: 1px;
+}
+
+#pf-info-scroll {
+  min-height: 0;
+  overflow-y: auto;
+  padding-right: 34px; /* room for the close button */
+  scrollbar-color: var(--pf-line) transparent;
+  scrollbar-width: thin;
+}
+
+#pf-info-close {
+  -webkit-appearance: none;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  height: 44px;
+  opacity: 0;
+  padding: 0;
+  pointer-events: none;
+  position: absolute;
+  right: -10px;
+  top: -12px;
+  transition: opacity 0.3s;
+  width: 44px;
+  z-index: 1;
+}
+
+#pf-info.is-pinned #pf-info-close,
+#pf-info-close:focus-visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#pf-info-close img {
+  filter: brightness(80%) saturate(0%);
+  transition: filter 0.3s;
+  width: 16px;
+}
+
+#pf-info-close:hover img {
+  filter: none;
+}
+
+#pf-leader {
+  height: 100%;
+  left: 0;
+  opacity: 0;
+  pointer-events: none;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 851;
+}
+
+#pf-leader.is-shown {
+  opacity: 1;
+  transition: opacity 0.4s;
+}
+
+#pf-leader line,
+.pf-string line {
+  stroke: #b5a95e; /* the gold of the scene's own lines */
+  stroke-linecap: round;
+  stroke-width: 2;
+}
+
+.pf-string {
+  height: 100%;
+  left: 0;
+  overflow: visible;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  width: 34px;
+}
+
+.pf-string circle {
+  fill: #fff;
+  filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.7));
+}
+
+#pf-info .pf-string circle,
+#pf-info .pf-node,
+#pf-info h3 {
+  animation: pf-fade 0.4s calc(var(--i, 1) * 90ms + 120ms) both;
+}
+
+#pf-info .pf-string line {
+  animation: pf-draw 0.25s calc(var(--i) * 90ms + 60ms) both linear;
+  stroke-dasharray: 1;
+}
+
+@keyframes pf-fade {
+  from { opacity: 0; }
+}
+
+@keyframes pf-draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+/* ---------- section content, shared with small screens ---------- */
+
+.pf-section {
+  font-family: "Open Sans", sans-serif;
+  font-size: var(--pf-size);
+  line-height: 1.6;
+  padding-left: 46px;
+  position: relative;
+}
+
+.pf-section[hidden] {
+  display: none;
+}
+
+.pf-section h2 {
+  color: var(--pf-gold);
+  font-family: "Inknut Antiqua", serif;
+  font-size: calc(var(--pf-size) * 1.6);
+  letter-spacing: 1px;
+  line-height: 1.3;
+  margin-bottom: 14px;
+  outline: none;
+}
+
+.pf-section h3 {
+  color: var(--pf-gold);
+  font-style: italic;
+  letter-spacing: 1px;
+  margin: 18px 0 6px;
+}
+
+.pf-section p {
+  margin-bottom: 14px;
+}
+
+.pf-section ul {
+  list-style: none;
+}
+
+.pf-section a {
+  color: var(--pf-gold);
+  text-underline-offset: 3px;
+}
+
+.pf-section a:hover {
+  color: #fff;
+}
+
+.pf-lead,
+.pf-strong {
+  color: #fff;
+}
+
+.pf-lead {
+  font-size: 1.12em;
+}
+
+.pf-minor,
+.pf-placeholder {
+  color: var(--pf-minor);
+}
+
+.pf-name .pf-placeholder,
+.pf-tagline .pf-placeholder {
+  color: inherit;
+  opacity: 0.8;
+}
+
+.pf-band li {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  padding: 5px 0;
+}
+
+.pf-records li {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.pf-dates li {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 70px minmax(0, 1fr);
+  margin-bottom: 16px;
+}
+
+.pf-date {
+  color: var(--pf-gold);
+}
+
+.pf-play {
+  -webkit-appearance: none;
+  background: transparent;
+  border: 1px solid var(--pf-gold);
+  border-radius: 50%;
+  cursor: pointer;
+  flex: none;
+  height: 44px;
+  margin-right: 4px;
+  padding: 0;
+  position: relative;
+  width: 44px;
+}
+
+.pf-play::after {
+  background: var(--pf-gold);
+  clip-path: polygon(12% 0, 100% 50%, 12% 100%);
+  content: "";
+  inset: 14px;
+  position: absolute;
+}
+
+.pf-play.is-playing::after {
+  clip-path: polygon(0 0, 34% 0, 34% 100%, 66% 100%, 66% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.pf-play:disabled {
+  cursor: default;
+  opacity: 0.35;
+}
+
+.pf-email {
+  display: block;
+  font-size: 1.12em;
+  margin-bottom: 14px;
+  overflow-wrap: anywhere;
+}
+
+.pf-links li {
+  padding: 5px 0;
+}
+
+/* ---------- keyboard focus ---------- */
+
+.pf-label:focus-visible,
+#pf-info-close:focus-visible,
+.pf-section a:focus-visible,
+.pf-play:focus-visible,
+.pf-credit a:focus-visible,
+#game-buttons .game-button:focus-visible {
+  outline: 1px solid var(--pf-gold);
+  outline-offset: 2px;
+}
+
+/* ---------- small screens ---------- */
+
+#pf-small {
+  display: none;
+}
+
+@media only screen and (max-width: 850px) {
+  :root {
+    --pf-size: 16px;
+  }
+
+  html,
+  body {
+    height: auto;
+    overflow: visible;
+  }
+
+  a-scene,
+  #small-screen-fallback,
+  #game-buttons,
+  #audio-warning,
+  #pf-wall,
+  #pf-enter,
+  #pf-masthead,
+  #pf-credit-desktop,
+  #pf-sky,
+  #pf-leader,
+  #pf-info {
+    display: none;
+  }
+
+  #pf-small {
+    box-sizing: border-box;
+    color: var(--pf-text);
+    display: block;
+    margin: 0 auto;
+    max-width: 520px;
+    padding: 24px 24px 48px;
+  }
+
+  /* the loop is a recording of the original page: crop off its old buttons */
+  #pf-small-scene {
+    aspect-ratio: 100 / 86;
+    content: url("../img/capture.gif");
+    display: block;
+    object-fit: cover;
+    object-position: top;
+    margin: 24px 0 10px;
+    width: 100%;
+  }
+
+  #pf-small-hint {
+    color: var(--pf-minor);
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    font-style: italic;
+    line-height: 1.6;
+  }
+
+  #pf-small .pf-section {
+    margin-top: 48px;
+  }
+
+  #pf-small .pf-credit {
+    border-top: 1px solid var(--pf-line);
+    font-size: 13px;
+    margin-top: 40px;
+    padding-top: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #pf-info *,
+  #pf-info::before {
+    animation: none !important;
+  }
+
+  #pf-wall,
+  .pf-poster-photo {
+    transition: none;
+  }
+}
