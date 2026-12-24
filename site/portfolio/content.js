@@ -12,15 +12,15 @@
  * index.html. Search engines and link previews read those, not this file.
  */
 window.PORTFOLIO = {
-  name: "[Musician Name]",
-  tagline: "[Instrument], [City]",
+  name: "Zion Ortiz",
+  tagline: "Bass, Saxophone, Piano",
 
   // The photo on the opening poster. Put a portrait-shaped image in the
   // portfolio folder and write its name here, like "portfolio/me.jpg".
   // headshotFocus picks what stays in frame: "50% 0%" is the top of the
   // photo, "50% 50%" the middle. Photos are shown in black and white.
-  headshot: "portfolio/headshot-placeholder.svg",
-  headshotFocus: "50% 30%",
+  headshot: "portfolio/jazz-headshot.jpg",
+  headshotFocus: "58% 50%",
 
   about: {
     heading: "About",
